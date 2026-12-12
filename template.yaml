@@ -11,7 +11,7 @@ metadata:
 spec:
   source:
     forge: github
-    repo: tibrezus/harmostes-template-wiki-lint
+    repo: Harmostes/harmostes-template-wiki-lint
     path: template.yaml
     branch: main
     secretRef:

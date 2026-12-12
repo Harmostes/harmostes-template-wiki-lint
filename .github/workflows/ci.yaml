@@ -19,7 +19,7 @@ jobs:
       - name: checkout the kernel at the pinned tag
         uses: actions/checkout@v4
         with:
-          repository: tibrezus/harmostes
+          repository: Harmostes/harmostes
           ref: ${{ env.CONFORMANCE_TAG }}
           path: kernel
       - uses: actions/setup-go@v5
@@ -44,7 +44,7 @@ jobs:
       - name: checkout the kernel at the pinned tag
         uses: actions/checkout@v4
         with:
-          repository: tibrezus/harmostes
+          repository: Harmostes/harmostes
           ref: ${{ env.KERNEL_TAG }}
           path: kernel
       - name: vendored plugins match the kernel's image content
